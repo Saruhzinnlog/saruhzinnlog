@@ -1,6 +1,1 @@
-nn faço ideia doq colocar aq
-
-
-
-
-GGEZ
+print("sou legal")

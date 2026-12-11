@@ -41,7 +41,7 @@
    <div>
       <div align="left">
          <h1>OBS:</h1> <br>
-         <h2>Tudo oque eu sei é por treinamento próprio e um pouco de cursos de internet, nunca trabalhei ou fiz projeto pra alguém</h2>
+         <h2>Tudo oque eu sei é por treinamento próprio e um pouco de cursos de internet, nunca trabalhei ou fiz algum projeto pra alguém</h2>
    <image src="https://imgs.search.brave.com/w9K8eOmdpW9coFcM9Yxym5EdG3ya3L4z4GDXDu2Oifg/rs:fit:0:180:1:0/g:ce/aHR0cHM6Ly9iLnRo/dW1icy5yZWRkaXRt/ZWRpYS5jb20vcDYy/Sm9EdC05Qmxkb05D/QmFoUzgyRHBVdFVh/T0pmUnJXUmkzbU5P/akZnby5qcGc"
       width="250"
       height="250"/>
